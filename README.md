@@ -30,4 +30,4 @@
 
 ### 📫 Contact
 - Email: hanzlamalik3761@gmail.com  
-- LinkedIn: https://linkedin.com/in/hanzla-malik-537b06211
+- LinkedIn: https://www.linkedin.com/in/malik-m-hunzela/
